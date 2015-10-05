@@ -1,3 +1,5 @@
+Configuration is defined in `config.json` located in the same directory of `nyapass`. Items that are missing will be loaded from `config.json.example`.
+
 ## Common options
 
 * `log_level`: Log level of `nyapass`, can be one of the [levels defined by logging module of Python](https://docs.python.org/3/library/logging.html#logging-levels). Set to `INFO` or higher to disable request logging.
