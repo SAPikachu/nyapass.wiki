@@ -41,3 +41,27 @@
 ## Server options
 
 * `port`: Listening port of `nyapass` server. Should be 443 normally.
+
+* `listen_host`: Listening address of `nyapass` server.
+
+* `masq_host`: Host of the website that will be presented to unauthenticated clients.
+
+* `masq_port`: Port of the website that will be presented to unauthenticated clients.
+
+* `masq_strip_cookies`: Whether to strip all cookies coming from `masq_host`.
+
+* `standalone_mode`: If set to `false`, requests will be forwarded to another HTTP proxy (specified by `forwarder_host` and `forwarder_port`). If set to `true`, `nyapass` server will forward requests itself.
+
+* `forwarder_host`: Host of forwarding HTTP proxy. Ignored if `standalone_mode` if `true`.
+
+* `forwarder_port`: Port of forwarding HTTP proxy. Ignored if `standalone_mode` if `true`.
+
+* `banned_network_list`: Path to a file listing all IP networks that will be refused by `nyapass` server. Use `chnetworks-build.py` to build this file with all Chinese IP networks.
+
+* `banned_domains`: List of domain suffixes that will be refused by `nyapass` server. (Some Chinese websites offer CDN outside China, so their IP will not be inside China and has to be listed in here.)
+
+* `tls_cert`: Path to certificate used by `nyapass` server.
+
+* `tls_key`: Path to private key file used by `nyapass` server.
+
+* `tls_ciphers`: TLS cipher list (in OpenSSL format) that `nyapass` server uses.
