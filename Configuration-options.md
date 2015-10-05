@@ -37,3 +37,7 @@
 * `pin_server_cert`: Set to `true` to raise a critical error when certificate of server changes between requests, preventing MITM attack.
 
 * `known_hosts_file`: Path to file saving fingerprints of server certificates.
+
+## Server options
+
+* `port`: Listening port of `nyapass` server. Should be 443 normally.
