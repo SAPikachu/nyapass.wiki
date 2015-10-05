@@ -1,1 +1,1 @@
-Welcome to the nyapass wiki!
+[Configuration options](https://github.com/SAPikachu/nyapass/wiki/Configuration-options)
