@@ -14,11 +14,11 @@ Configuration is defined in `config.json` located in the same directory of `nyap
 
 ## Client options
 
-* `port`: Listening port of local HTTP proxy.
+* `port`: Listening port of local HTTP proxy. Set to `null` to disable HTTP proxy support.
 
-* `socks5_port`: Listening port of local Socks5 proxy.
+* `socks5_port`: Listening port of local Socks5 proxy. Set to `null` to disable Socks5 proxy support.
 
-* `shadowsocks_port`: Listening port of shadowsocks *server*. This is intended to be used on a server inside China to provide authenticated proxy service.
+* `shadowsocks_port`: Listening port of shadowsocks *server*. This is intended to be used on a server inside China to provide authenticated proxy service. Set to `null` to disable.
 
 * `listen_host`: Listening host of all the local services.
 
