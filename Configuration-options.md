@@ -12,6 +12,10 @@ Configuration is defined in `config.json` located in the same directory of `nyap
 
 * `pbkdf2_rounds`: Number of rounds of PBKDF2.
 
+* `use_custom_dns_resolver`: Use [dnspython](https://github.com/rthalley/dnspython) to resolve domains, which should be faster on many systems thanks to internal caching.
+
+* `threadpool_workers`: Number of thread pool workers. Thread pool is mainly used by DNS resolver, setting this to a high value can increase number of parallel DNS requests, in expense of memory.
+
 ## Client options
 
 * `port`: Listening port of local HTTP proxy. Set to `null` to disable HTTP proxy support.
